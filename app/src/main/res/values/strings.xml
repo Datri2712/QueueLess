@@ -1,0 +1,406 @@
+<resources>
+    <string name="app_name">QueueLess</string>
+    
+    <!-- Auth -->
+    <string name="welcome_title">Welcome to QueueLess</string>
+    <string name="welcome_subtitle">Skip the line, save your time</string>
+    <string name="get_started">Get Started</string>
+    <string name="login">Login</string>
+    <string name="login_subtitle">Sign in to continue</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="name">Full Name</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    <string name="dont_have_account_prefix">Don\'t have an account? </string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="already_have_account_prefix">Already have an account? </string>
+    <string name="send_reset_link">Send Reset Link</string>
+    <string name="back_to_login">Back to Login</string>
+    <string name="admin_login">Admin Login</string>
+    <string name="user_login">User Login</string>
+    <string name="create_account">Create Account</string>
+    <string name="register_subtitle">Join QueueLess today</string>
+    
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Book Queue Tokens</string>
+    <string name="onboarding_desc_1">Book your queue tokens remotely from anywhere</string>
+    <string name="onboarding_title_2">Track Live Status</string>
+    <string name="onboarding_desc_2">Monitor your queue position in real-time</string>
+    <string name="onboarding_title_3">Save Time</string>
+    <string name="onboarding_desc_3">No more waiting in long queues</string>
+    <string name="next">Next</string>
+    <string name="skip">Skip</string>
+    
+    <!-- User Dashboard -->
+    <string name="user_dashboard">Dashboard</string>
+    <string name="user_dashboard_subtitle">Manage your queue experience</string>
+    <string name="book_token">Book Token</string>
+    <string name="my_tokens">My Tokens</string>
+    <string name="live_queue">Live Queue</string>
+    <string name="notifications">Notifications</string>
+    <string name="profile">Profile</string>
+    <string name="settings">Settings</string>
+    <string name="help_support">Help &amp; Support</string>
+    <string name="feedback">Feedback</string>
+    <string name="logout">Logout</string>
+    <string name="welcome_user">Welcome, %1$s</string>
+    <string name="welcome">Welcome!</string>
+    <string name="dashboard_subtitle">What would you like to do today?</string>
+    <string name="home">Home</string>
+    <string name="my_profile">My Profile</string>
+    <string name="get_in_line">Get in line quickly</string>
+    <string name="view_history">View your history</string>
+    <string name="real_time_status">Real-time status</string>
+    <string name="stay_updated">Stay updated</string>
+    <string name="share_thoughts">Share your thoughts</string>
+    <string name="get_assistance">Get assistance</string>
+    <string name="open">Open</string>
+    
+    <!-- Service Centers -->
+    <string name="service_centers">Service Centers</string>
+    <string name="service_center">Service Center</string>
+    <string name="select_service_center">Select a Service Center</string>
+    <string name="center_details">Center Details</string>
+    <string name="available_services">Available Services</string>
+    <string name="location">Location</string>
+    <string name="status">Status</string>
+    <string name="active">Active</string>
+    <string name="inactive">Inactive</string>
+    <string name="no_centers_available">No service centers available</string>
+    <string name="check_back_later">Check back later for new centers</string>
+    <string name="search_centers">Search centers...</string>
+    
+    <!-- Services -->
+    <string name="select_service">Select Service</string>
+    <string name="avg_service_time">Avg. Service Time</string>
+    <string name="avg_service_time_minutes">Avg. Service Time (min)</string>
+    <string name="minutes">min</string>
+    <string name="no_services_available">No services available</string>
+    <string name="services">Services</string>
+    <string name="description">Description</string>
+    
+    <!-- Token Booking -->
+    <string name="book_your_token">Book Your Token</string>
+    <string name="confirm_booking">Confirm Booking</string>
+    <string name="review_details">Review your booking details</string>
+    <string name="estimated_wait">Estimated Wait Time</string>
+    <string name="estimated_wait_time">Estimated Wait: %1$d min</string>
+    <string name="token_booked">Token Booked Successfully!</string>
+    <string name="your_token_number">Your Token Number</string>
+    <string name="people_ahead">People Ahead</string>
+    <string name="people_ahead_count">%1$d people ahead</string>
+    <string name="view_queue_status">View Queue Status</string>
+    <string name="done">Done</string>
+    <string name="booking_confirmation">Booking Confirmation</string>
+    <string name="now_serving">Now Serving</string>
+    <string name="current_queue">Current Queue</string>
+    <string name="queue_stats">Queue Stats</string>
+    <string name="in_queue">In Queue</string>
+    
+    <!-- Token Status -->
+    <string name="waiting">Waiting</string>
+    <string name="serving">Serving</string>
+    <string name="served">Served</string>
+    <string name="cancelled">Cancelled</string>
+    <string name="called">Called</string>
+    <string name="completed">Completed</string>
+    <string name="no_show">No Show</string>
+    <string name="token_number">Token #</string>
+    <string name="token_number_format">#%1$03d</string>
+    <string name="current_token">Current Token</string>
+    <string name="your_position">Your Position</string>
+    <string name="your_turn_soon">Your turn is coming up soon!</string>
+    <string name="your_turn_now">It\'s your turn now!</string>
+    <string name="position_in_queue">Position %1$d in queue</string>
+    
+    <!-- My Tokens -->
+    <string name="active_tokens">Active Tokens</string>
+    <string name="token_history">Token History</string>
+    <string name="no_tokens">No tokens found</string>
+    <string name="no_active_tokens">You don\'t have any active tokens</string>
+    <string name="book_first_token">Book your first token to get started</string>
+    <string name="book_now">Book Now</string>
+    <string name="cancel_token">Cancel Token</string>
+    <string name="cancel_token_confirm">Are you sure you want to cancel this token?</string>
+    <string name="token_cancelled">Token cancelled successfully</string>
+    
+    <!-- Live Queue -->
+    <string name="live_queue_status">Live Queue Status</string>
+    <string name="queue_progress">Queue Progress</string>
+    <string name="total_in_queue">Total in Queue</string>
+    <string name="avg_wait_time">Average Wait Time</string>
+    <string name="refresh_queue">Refresh Queue</string>
+    <string name="queue_updated">Queue status updated</string>
+    
+    <!-- Profile -->
+    <string name="edit_profile">Edit Profile</string>
+    <string name="edit_your_profile">Edit Your Profile</string>
+    <string name="update_your_info">Update your personal information</string>
+    <string name="personal_info">Personal Information</string>
+    <string name="save">Save</string>
+    <string name="phone">Phone Number</string>
+    <string name="member_since">Member Since</string>
+    <string name="total_bookings">Total Bookings</string>
+    <string name="tokens_booked">Tokens Booked</string>
+    <string name="tokens_booked_count">%1$d tokens booked</string>
+    <string name="profile_updated">Profile updated successfully</string>
+    <string name="change_password">Change Password</string>
+    <string name="password_reset_sent">Password reset email sent</string>
+    <string name="error_sending_reset">Error sending password reset email</string>
+    
+    <!-- Notifications -->
+    <string name="no_notifications">No notifications yet</string>
+    <string name="notifications_will_appear">Your notifications will appear here</string>
+    <string name="mark_all_read">Mark All as Read</string>
+    <string name="clear_all">Clear All</string>
+    <string name="notification_token_called">Your token #%1$d has been called!</string>
+    <string name="notification_almost_turn">Almost your turn! Only %1$d ahead</string>
+    
+    <!-- Feedback -->
+    <string name="submit_feedback">Submit Feedback</string>
+    <string name="rate_experience">Rate Your Experience</string>
+    <string name="feedback_message">Your Feedback</string>
+    <string name="feedback_hint">Tell us about your experience...</string>
+    <string name="submit">Submit</string>
+    <string name="feedback_success">Thank you for your feedback!</string>
+    <string name="feedback_subtitle">We\'d love to hear from you</string>
+    <string name="rate_us">How would you rate your experience?</string>
+    
+    <!-- Settings -->
+    <string name="notification_settings">Notification Settings</string>
+    <string name="enable_notifications">Enable Notifications</string>
+    <string name="push_notifications">Push Notifications</string>
+    <string name="receive_queue_updates">Receive real-time queue updates</string>
+    <string name="sound">Sound</string>
+    <string name="vibrate">Vibrate</string>
+    <string name="vibration">Vibration</string>
+    <string name="language">Language</string>
+    <string name="about">About</string>
+    <string name="version">Version</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="terms_of_service">Terms of Service</string>
+    <string name="terms">Terms</string>
+    <string name="about_queueless">About QueueLess</string>
+    <string name="about_message">QueueLess v1.0.0\n\nA virtual queue management platform to help you save time by booking tokens remotely and tracking your queue position in real-time.\n\n© 2024 QueueLess. All rights reserved.</string>
+    <string name="rate_app">Rate App</string>
+    <string name="clear_local_data">Clear Local Data</string>
+    <string name="clear_data_confirmation">This will clear all cached data and preferences. Are you sure?</string>
+    <string name="clear">Clear</string>
+    <string name="data_cleared">Local data cleared</string>
+    <string name="danger_zone">Danger Zone</string>
+    <string name="clear_data">Clear Data</string>
+    <string name="navigate">Navigate</string>
+    <string name="queue_settings">Queue Settings</string>
+    <string name="auto_call_next">Auto Call Next</string>
+    <string name="auto_call_next_desc">Automatically call next token when marking served</string>
+    
+    <!-- Help & Support -->
+    <string name="faq">Frequently Asked Questions</string>
+    <string name="contact_us">Contact Us</string>
+    <string name="email_support">Email Support</string>
+    <string name="call_support">Call Support</string>
+    <string name="live_chat">Live Chat</string>
+    <string name="help_subtitle">How can we help you?</string>
+    <string name="support_email">support@queueless.app</string>
+    <string name="support_phone">+1 (800) 123-4567</string>
+    <string name="error_opening_link">Unable to open link</string>
+    <string name="error_opening_email">Unable to open email app</string>
+    <string name="error_opening_phone">Unable to make call</string>
+    <string name="coming_soon">Coming Soon</string>
+    
+    <!-- Logout -->
+    <string name="logout_confirm">Are you sure you want to logout?</string>
+    <string name="logout_confirmation">You will need to sign in again to access your account.</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="cancel">Cancel</string>
+    <string name="go_back">Go Back</string>
+    
+    <!-- Admin Dashboard -->
+    <string name="admin_dashboard">Admin Dashboard</string>
+    <string name="welcome_admin">Welcome, Admin</string>
+    <string name="admin_dashboard_subtitle">Manage your service centers and queues</string>
+    <string name="manage_centers">Manage Centers</string>
+    <string name="manage_services">Manage Services</string>
+    <string name="manage_queue">Manage Queue</string>
+    <string name="analytics">Analytics</string>
+    <string name="admin_profile">Admin Profile</string>
+    <string name="admin_settings">Admin Settings</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="centers">Centers</string>
+    <string name="active_queues">Active Queues</string>
+    <string name="today_tokens">Today\'s Tokens</string>
+    <string name="administrator">Administrator</string>
+    <string name="admin">Admin</string>
+    <string name="centers_managed">Centers Managed</string>
+    <string name="centers_managed_count">Managing %1$d centers</string>
+    <string name="add_edit_centers">Add, edit &amp; delete centers</string>
+    <string name="add_edit_services">Add, edit &amp; delete services</string>
+    <string name="view_all_queues">View all active queues</string>
+    <string name="serve_customers">Serve waiting customers</string>
+    
+    <!-- Admin - Centers -->
+    <string name="add_center">Add Center</string>
+    <string name="edit_center">Edit Center</string>
+    <string name="center_name">Center Name</string>
+    <string name="center_location">Center Location</string>
+    <string name="delete_center">Delete Center</string>
+    <string name="delete_center_confirmation">Are you sure you want to delete this center? This action cannot be undone.</string>
+    <string name="center_saved">Center saved successfully</string>
+    <string name="center_deleted">Center deleted successfully</string>
+    <string name="save_center">Save Center</string>
+    <string name="save_center_first">Please save the center first</string>
+    <string name="center_active">Center Active</string>
+    <string name="address">Address</string>
+    <string name="no_centers">No service centers</string>
+    <string name="no_active_centers">No active centers</string>
+    <string name="add_centers_to_manage">Add service centers to start managing queues</string>
+    <string name="error_no_center">No center selected</string>
+    <string name="create_center_first">You need to create a service center first before you can manage services or queues.</string>
+    <string name="fill_center_info">Fill in the center information</string>
+    <string name="contact_info">Contact Information</string>
+    <string name="fill_service_info">Fill in the service details</string>
+    <string name="service_settings">Service Settings</string>
+    
+    <!-- Admin - Services -->
+    <string name="add_service">Add Service</string>
+    <string name="edit_service">Edit Service</string>
+    <string name="service_name">Service Name</string>
+    <string name="average_time">Average Time (minutes)</string>
+    <string name="delete_service">Delete Service</string>
+    <string name="delete_service_confirmation">Are you sure you want to delete this service? This action cannot be undone.</string>
+    <string name="service_saved">Service saved successfully</string>
+    <string name="service_deleted">Service deleted successfully</string>
+    <string name="save_service">Save Service</string>
+    <string name="select_center">Select Center</string>
+    <string name="service_active">Service Active</string>
+    <string name="max_tokens_per_day">Max Tokens Per Day</string>
+    <string name="service_time_info">Average service time is used to calculate estimated wait times for customers.</string>
+    <string name="error_loading_services">Error loading services</string>
+    <string name="info">Info</string>
+    
+    <!-- Admin - Queue Management -->
+    <string name="queue_management">Queue Management</string>
+    <string name="call_next">Call Next</string>
+    <string name="mark_served">Mark Served</string>
+    <string name="total_served">Total Served</string>
+    <string name="total_cancelled">Total Cancelled</string>
+    <string name="total_waiting">Total Waiting</string>
+    <string name="reset_queue">Reset Queue</string>
+    
+    <!-- Admin - Token Actions -->
+    <string name="call_next_token">Call Next Token</string>
+    <string name="calling_token">Calling Token #%1$d</string>
+    <string name="no_tokens_waiting">No tokens waiting</string>
+    <string name="token_called">Token called successfully</string>
+    <string name="mark_token_served">Mark Token Served</string>
+    <string name="mark_token_served_title">Mark Token as Served</string>
+    <string name="token_marked_served">Token marked as served</string>
+    <string name="confirm_served">Confirm Served</string>
+    <string name="cancel_token_admin">Cancel Token</string>
+    <string name="cancel_token_title">Cancel Token</string>
+    <string name="cancel_token_warning">This will cancel the token and notify the customer. This action cannot be undone.</string>
+    <string name="confirm_cancel">Confirm Cancel</string>
+    <string name="cancellation_reason">Cancellation Reason (Optional)</string>
+    <string name="select_token">Select Token</string>
+    <string name="token_not_found">Token not found</string>
+    <string name="error_calling_token">Error calling token</string>
+    <string name="error_marking_served">Error marking token as served</string>
+    <string name="error_cancelling_token">Error cancelling token</string>
+    <string name="mark_no_show">Mark as No Show</string>
+    <string name="mark_no_show_confirmation">Mark token #%1$d as no show and call next?</string>
+    <string name="warning">Warning</string>
+    
+    <!-- Analytics -->
+    <string name="today_stats">Today\'s Statistics</string>
+    <string name="served_today">Served Today</string>
+    <string name="cancelled_today">Cancelled Today</string>
+    <string name="avg_service_time_today">Avg. Service Time</string>
+    
+    <!-- Errors -->
+    <string name="error_empty_fields">Please fill all required fields</string>
+    <string name="error_invalid_email">Please enter a valid email</string>
+    <string name="error_password_short">Password must be at least 6 characters</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_loading_data">Error loading data</string>
+    <string name="error_network">Network error. Please try again.</string>
+    <string name="error_unknown">An unknown error occurred</string>
+    <string name="error_saving">Error saving: </string>
+    <string name="error_deleting">Error deleting: </string>
+    <string name="error_invalid_number">Please enter a valid number</string>
+    <string name="required_field">This field is required</string>
+    
+    <!-- Common -->
+    <string name="loading">Loading...</string>
+    <string name="refresh">Refresh</string>
+    <string name="retry">Retry</string>
+    <string name="ok">OK</string>
+    <string name="confirm">Confirm</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="add">Add</string>
+    <string name="search">Search</string>
+    <string name="no_data">No data available</string>
+    <string name="app_version">v1.0.0</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    
+    <!-- Additional Strings -->
+    <string name="your_token">Your Token</string>
+    <string name="booked">Booked</string>
+    <string name="booked_at">Booked at %1$s</string>
+    <string name="est_wait_min">Est. Wait (min)</string>
+    <string name="queue_info">Queue Info</string>
+    <string name="service_details">Service Details</string>
+    <string name="all">All</string>
+    <string name="available">Available</string>
+    <string name="search_services">Search services...</string>
+    <string name="no_services_found">No services found</string>
+    <string name="try_different_search">Try a different search term</string>
+    <string name="service">Service</string>
+    <string name="confirm_and_generate_token">Confirm &amp; Generate Token</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="how_was_experience">How was your experience?</string>
+    <string name="your_feedback">Your Feedback</string>
+    <string name="help">Help</string>
+    <string name="how_can_we_help">How can we help you?</string>
+    <string name="choose_contact_method">Choose a contact method</string>
+    <string name="go">Go</string>
+    <string name="phone_support">Phone Support</string>
+    <string name="faq_subtitle">Frequently Asked Questions</string>
+    <string name="connecting">Connecting...</string>
+    <string name="currently_serving">Currently Serving</string>
+    <string name="est_wait">Est. Wait</string>
+    <string name="logout_confirmation_title">Logout</string>
+    <string name="logout_confirmation_message">Are you sure you want to logout?</string>
+    <string name="no_tokens_yet">No tokens yet</string>
+    <string name="version_1_0_0">Version 1.0.0</string>
+    <string name="success">Success!</string>
+    <string name="booking_confirmed">Your booking has been confirmed</string>
+    <string name="go_to_dashboard">Go to Dashboard</string>
+    <string name="notification">Notification</string>
+    <string name="error_loading_tokens">Error loading tokens</string>
+    <string name="error_loading_notifications">Error loading notifications</string>
+    <string name="token_booked_success">Your token has been booked successfully!</string>
+    <string name="token_booked_successfully">Your token has been booked successfully</string>
+    <string name="welcome_admin_format">Welcome, %1$s</string>
+    <string name="people_ahead_format">%1$d people ahead of you</string>
+    <string name="error_not_logged_in">Please login to continue</string>
+    <string name="error_name_required">Name is required</string>
+    <string name="error_update_failed">Failed to update profile</string>
+    <string name="error_feedback_required">Please enter your feedback</string>
+    <string name="error_rating_required">Please provide a rating</string>
+    <string name="thank_you_feedback">Thank you for your feedback!</string>
+    <string name="error_submit_failed">Failed to submit feedback</string>
+    <string name="support_request">Support Request - QueueLess App</string>
+    <string name="faq_content">Frequently Asked Questions:\n\n1. How do I book a token?\nOpen the app, select a service center, choose a service, and tap Book Token.\n\n2. Can I cancel my token?\nYes, go to My Tokens and tap Cancel on your active token.\n\n3. How do I know when it\'s my turn?\nYou\'ll receive a notification when your turn is approaching.\n\n4. Is this service free?\nYes, the app is free to use.</string>
+    <string name="please_wait">Please wait for your turn</string>
+    <string name="now">Now!</string>
+    <string name="your_turn">It\'s your turn!</string>
+    <string name="turn_passed">Your turn has passed</string>
+    <string name="notification_unread">Unread</string>
+</resources>

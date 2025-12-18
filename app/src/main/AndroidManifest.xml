@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.queueless.app">
+
+    <application
+        android:name=".QueueLessApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.QueueLess">
+        
+        <!-- Auth -->
+        <activity android:name=".ui.auth.SplashActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".ui.auth.OnboardingActivity"/>
+        <activity android:name=".ui.auth.LoginActivity"/>
+        <activity android:name=".ui.auth.RegisterActivity"/>
+        <activity android:name=".ui.auth.ForgotPasswordActivity"/>
+        
+        <!-- User -->
+        <activity android:name=".ui.user.UserDashboardActivity"/>
+        <activity android:name=".ui.user.ServiceCenterListActivity"/>
+        <activity android:name=".ui.user.ServiceCenterDetailActivity"/>
+        <activity android:name=".ui.user.ServiceListActivity"/>
+        <activity android:name=".ui.user.BookTokenActivity"/>
+        <activity android:name=".ui.user.TokenConfirmationActivity"/>
+        <activity android:name=".ui.user.MyTokensActivity"/>
+        <activity android:name=".ui.user.LiveQueueStatusActivity"/>
+        <activity android:name=".ui.user.QueueProgressActivity"/>
+        <activity android:name=".ui.user.NotificationsActivity"/>
+        <activity android:name=".ui.user.UserProfileActivity"/>
+        <activity android:name=".ui.user.EditProfileActivity"/>
+        <activity android:name=".ui.user.SettingsActivity"/>
+        <activity android:name=".ui.user.HelpSupportActivity"/>
+        <activity android:name=".ui.user.LogoutConfirmActivity"/>
+        <activity android:name=".ui.user.FeedbackActivity"/>
+        
+        <!-- Admin -->
+        <activity android:name=".ui.admin.AdminDashboardActivity"/>
+        <activity android:name=".ui.admin.AddEditCenterActivity"/>
+        <activity android:name=".ui.admin.AddEditServiceActivity"/>
+        <activity android:name=".ui.admin.QueueManagementActivity"/>
+        <activity android:name=".ui.admin.CallNextTokenActivity"/>
+        <activity android:name=".ui.admin.MarkTokenServedActivity"/>
+        <activity android:name=".ui.admin.CancelTokenActivity"/>
+        <activity android:name=".ui.admin.AdminProfileActivity"/>
+        <activity android:name=".ui.admin.AdminSettingsActivity"/>
+
+    </application>
+
+</manifest>
